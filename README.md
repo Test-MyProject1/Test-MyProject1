@@ -12,12 +12,12 @@ My journey in investigation movies led me to develop a passion for cybersecurity
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | <a href="https://github.com/Test-MyProject1/SOC-Automation/blob/main/README.md"> SOC Automation Lab </a>|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+|  Security Automation with Shuffler SOAR          |  <a href="https://github.com/Test-MyProject1/SOC-Automation/blob/main/README.md"> SOC Automation Lab </a>|
+| Network Traffic Monitoring and Attack Detection | Loading...|
+| Active Directory Monitoring       | Loading... |
+| Incident Response Planning and Execution      | Loading... |
+| Case Management with TheHive                  | Loading... |
+| Scripting and Automation for Threat Mitigation | Loading...|
 
 ## Tools
 
