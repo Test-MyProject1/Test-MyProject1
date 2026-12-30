@@ -55,5 +55,4 @@ My journey in investigation movies led me to develop a passion for cybersecurity
 </div>
 
 ## Projects
-- Detection Lab
 - SOC Automation Project
